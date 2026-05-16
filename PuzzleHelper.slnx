@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PuzzleHelper.Core/PuzzleHelper.Core.csproj" />
+  <Project Path="PuzzleHelper/PuzzleHelper.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
